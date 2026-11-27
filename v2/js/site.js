@@ -28,6 +28,7 @@
 
   var PAGES = [['index.html', 'Home'], ['map.html', 'Map'], ['countries.html', 'Countries'], ['timeline.html', 'Timeline'],
     ['gallery.html', 'Gallery'], ['videos.html', 'Videos'], ['2027.html', '2027']];
+  var SITES = [['https://gil-2027.netlify.app/', 'Museum'], ['https://sariggil-code.github.io/My-Journey/index.html', 'Archive']];
   var here = (location.pathname.split('/').pop() || 'index.html').toLowerCase() || 'index.html';
 
   document.addEventListener('DOMContentLoaded', function () {
@@ -35,7 +36,9 @@
     head.className = 'site-head';
     head.innerHTML = '<div class="wrap"><a class="brand" href="index.html"><i></i>Where I Have Been</a>' +
       '<button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false">' + icon('menu') + '</button>' +
-      '<nav class="nav" aria-label="Site">' + PAGES.map(function (p) { return '<a href="' + p[0] + '"' + (p[0] === here ? ' class="on" aria-current="page"' : '') + '>' + p[1] + '</a>'; }).join('') + '</nav></div>';
+      '<nav class="nav" aria-label="Site">' + PAGES.map(function (p) { return '<a href="' + p[0] + '"' + (p[0] === here ? ' class="on" aria-current="page"' : '') + '>' + p[1] + '</a>'; }).join('') +
+      '<span class="nav-sep" aria-hidden="true"></span>' +
+      SITES.map(function (p) { return '<a class="ext" href="' + p[0] + '" target="_blank" rel="noopener">' + p[1] + icon('upR') + '</a>'; }).join('') + '</nav></div>';
     document.body.insertBefore(head, document.body.firstChild);
     var nav = head.querySelector('.nav'), mb = head.querySelector('.menu-btn');
     var isHome = document.body.classList.contains('home');
