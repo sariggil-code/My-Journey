@@ -56,7 +56,7 @@ p{text-wrap:pretty}
 .nav a::after{content:"";position:absolute;left:13px;right:13px;bottom:6px;height:1px;background:var(--a1);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease-out)}
 .nav a.on{color:var(--ink)}
 .nav a.on::after{transform:scaleX(1)}
-.nav-sep{width:1px;align-self:center;height:18px;background:var(--line);margin:0 6px}
+.nav-sep{width:1.5px;align-self:center;height:20px;background:var(--muted);opacity:.55;margin:0 10px;border-radius:1px}
 .nav a.ext{display:inline-flex;align-items:center;gap:4px}
 .nav a.ext .ic{width:.8em;height:.8em}
 @media (hover:hover) and (pointer:fine){.nav a:hover{color:var(--ink)}.nav a:hover::after{transform:scaleX(1)}}
