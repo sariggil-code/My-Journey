@@ -14,15 +14,89 @@
 </head>
 <body>
 <main class="wrap">
+  <div class="trip-head">
+    <h1>Belize &amp; <span class="acc">Guatemala</span></h1>
+    <p>Yalla 2027. From the reef to the volcanoes, by boat and chicken bus.</p>
+  </div>
+
+  <section class="film-sec trip-film" id="film">
+    <div class="film">
+      <video id="film-v" controls playsinline preload="none" poster="../assets/video/belize-guatemala.jpg" src="../assets/video/belize-guatemala.mp4?v=1"></video>
+      <button class="film-cover" id="film-cover" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.4)),url(../assets/video/belize-guatemala.jpg)" aria-label="Play the film Belize and Guatemala"><span class="pb" id="pb"></span></button>
+    </div>
+    <div class="film-cap">
+      <div><h2>The route, before I go</h2><p class="meta">The film, 2:34</p></div>
+      <p class="trip-facts"><span><b>30</b> days</span><span><b>2</b> countries</span></p>
+    </div>
+  </section>
+
+  <section id="route">
+    <div class="sec-title"><h2>Where the road goes</h2></div>
+    <ol class="stops">
+      <li>
+        <img src="../assets/img/2027/islands.jpg" alt="Caye Caulker from the air" width="960" height="640" loading="lazy">
+        <p class="days">Days 1–3</p>
+        <h3>The islands of Belize</h3>
+        <p>Caye Caulker, Hol Chan reef and San Pedro, all by boat.</p>
+      </li>
+      <li>
+        <img src="../assets/img/2027/sanignacio.jpg" alt="The pyramid of Xunantunich" width="960" height="640" loading="lazy">
+        <p class="days">Days 4–5</p>
+        <h3>San Ignacio</h3>
+        <p>The Maya site of Xunantunich, then into the ATM cave.</p>
+      </li>
+      <li>
+        <img src="../assets/img/2027/peten.jpg" alt="The island town of Flores" width="960" height="640" loading="lazy">
+        <p class="days">Days 5–7</p>
+        <h3>Flores and Tikal</h3>
+        <p>Across the border to an island town, Tikal and Yaxha.</p>
+      </li>
+      <li>
+        <img src="../assets/img/2027/semuc.jpg" alt="Turquoise pools at Semuc Champey" width="960" height="640" loading="lazy">
+        <p class="days">Days 8–9</p>
+        <h3>Semuc Champey</h3>
+        <p>The Lanquín caves, turquoise pools and Cobán.</p>
+      </li>
+      <li>
+        <img src="../assets/img/2027/ixil.jpg" alt="A street in Chajul" width="960" height="640" loading="lazy">
+        <p class="days">Days 10–13</p>
+        <h3>The Ixil Triangle</h3>
+        <p>Nebaj, Chajul, Acul and Cotzal, up in the mountains.</p>
+      </li>
+      <li>
+        <img src="../assets/img/2027/xela.jpg" alt="Painted chicken buses" width="960" height="640" loading="lazy">
+        <p class="days">Days 14–16</p>
+        <h3>Chicken bus to Xela</h3>
+        <p>San Francisco El Alto, Zunil, Fuentes Georginas and Almolonga.</p>
+      </li>
+      <li>
+        <img src="../assets/img/2027/atitlan.jpg" alt="Lake Atitlán and its volcano" width="960" height="640" loading="lazy">
+        <p class="days">Days 17–19</p>
+        <h3>Chichicastenango and Lake Atitlán</h3>
+        <p>The market first, then from village to village by boat.</p>
+      </li>
+      <li>
+        <img src="../assets/img/2027/antigua.jpg" alt="A street in Ciudad Vieja with a volcano behind it" width="960" height="640" loading="lazy">
+        <p class="days">Days 20–24</p>
+        <h3>Antigua and its villages</h3>
+        <p>The old capital, Ciudad Vieja and San Antonio Aguas Calientes.</p>
+      </li>
+      <li>
+        <img src="../assets/img/2027/acatenango.jpg" alt="The volcanoes above the Antigua valley" width="960" height="640" loading="lazy">
+        <p class="days">Days 25–26</p>
+        <h3>Acatenango</h3>
+        <p>Up to 3,976 m, facing Volcán de Fuego.</p>
+      </li>
+    </ol>
+  </section>
+
   <div class="next-hero">
-    <img src="../assets/img/yalla-2027.jpg" alt="YALA 2027: Remote. Wild. Real. Same me, bigger dreams.">
-    <h1>2027: the unconquered <span class="acc">horizon</span></h1>
-    <p>2027 is calling. More wild. More remote. More unknown. Yalla 2027, here we come.</p>
+    <img loading="lazy" src="../assets/img/yalla-2027.jpg" alt="YALA 2027: Remote. Wild. Real. Same me, bigger dreams.">
   </div>
 
   <section>
     <div class="card roulette">
-      <h2>Where to next?</h2>
+      <h2>And after that?</h2>
       <div class="slot" id="slot">Spin to find out</div>
       <button class="btn" id="spin">Spin</button>
       <p style="color:var(--muted);font-size:.9rem;margin:16px 0 0" id="left"></p>
@@ -41,14 +115,67 @@
       <img src="../assets/img/wall-bear-hug.jpg" alt="Getting a bear hug from a bear" loading="lazy">
     </div>
   </section>
+
+  <details class="credits">
+    <summary>Film and photo credits</summary>
+    <p>Music: “Notanico Merengue” by Kevin MacLeod (<a href="https://incompetech.com">incompetech.com</a>), shortened and mixed with sound effects, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    <p>Maps: NASA Blue Marble. <a href="https://s2maps.eu">Sentinel-2 cloudless</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016 &amp; 2017), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, colour graded. Terrain Tiles by Mapzen / AWS. Roads © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, routed with OSRM.</p>
+    <p>Video clips from Pexels: <a href="https://www.pexels.com/video/32023744/">Alice Andreato</a>, <a href="https://www.pexels.com/video/17238039/">Florian Delée</a>, <a href="https://www.pexels.com/video/35552959/">Florian Delée</a>, <a href="https://www.pexels.com/video/16706268/">Florian Delée</a>, <a href="https://www.pexels.com/video/28322276/">Kelly</a>, <a href="https://www.pexels.com/video/17658222/">Florian Delée</a>, <a href="https://www.pexels.com/video/16874088/">Florian Delée</a>, <a href="https://www.pexels.com/video/35296866/">Florian Delée</a>, <a href="https://www.pexels.com/video/12902229/">Kelly</a>, <a href="https://www.pexels.com/video/9749514/">Uri Sperling</a>, <a href="https://www.pexels.com/video/7830799/">SwissHumanity Stories</a>, <a href="https://www.pexels.com/video/18809689/">Ron Sarfik</a>, <a href="https://www.pexels.com/video/18809616/">Ron Sarfik</a>.</p>
+    <p>Photos from Wikimedia Commons, cropped:</p>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Caye_Caulker_Belize_Barrier_Reef_Aerial_%28119509537%29.jpeg">Caye Caulker Belize Barrier Reef Aerial (119509537)</a>, Dronepicr, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:%22Bigga_Bubbles%22_boat_in_Palapa_Bar_and_Grill%2C_San_Pedro_Town%2C_Belize.jpg">&quot;Bigga Bubbles&quot; boat in Palapa Bar and Grill, San Pedro Town, Belize</a>, Subhashish Panigrahi, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Burns_Ave_in_San_Ignacio.jpg">Burns Ave in San Ignacio</a>, Kaldari, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Xunantunich_-_10074301004.jpg">Xunantunich - 10074301004</a>, Thomas Shahan, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Actun_Tunichil_Muknal_2010_1.jpg">Actun Tunichil Muknal 2010 1</a>, Antti T. Nissinen, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Flores_Island.jpg">Flores Island</a>, Juan Francisco, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Guatemala-1253_%282213625985%29.jpg">Guatemala-1253 (2213625985)</a>, Dennis G. Jarvis, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Shore_of_Yaxha_Lagoon_-_Yaxha_-_Peten_-_Guatemala_%2815694285169%29.jpg">Shore of Yaxha Lagoon - Yaxha - Peten - Guatemala (15694285169)</a>, Adam Jones from Kelowna, BC, Canada, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Cuevas_de_Lanquin_-_Guatemala_2.jpg">Cuevas de Lanquin - Guatemala 2</a>, Walter Rodriquez, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Water_fall_Lanquin.jpg">Water fall Lanquin</a>, Helene84, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Semuc_Champey%2C_AV_Guatemala_%282%29.jpg">Semuc Champey, AV Guatemala (2)</a>, Mario Bollini, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Parque_Central_de_Cob%C3%A1n_Guatemala_7.jpg">Parque Central de Cobán Guatemala 7</a>, Gobierno de Guatemala, Public domain</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Last_look_back_at_Nebaj_%286849898718%29.jpg">Last look back at Nebaj (6849898718)</a>, Murray Foubister, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Nebaj_%28Guatemala%2C_March_2020%29_-_28_%2850546907976%29.jpg">Nebaj (Guatemala, March 2020) - 28 (50546907976)</a>, Bruno Rijsman, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Street_Scene_-_Chajul_-_Quiche_-_Guatemala_-_02_%2815329520133%29.jpg">Street Scene - Chajul - Quiche - Guatemala - 02 (15329520133)</a>, Adam Jones from Kelowna, BC, Canada, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Amaneciendo_en_la_Finca_Acul.jpg">Amaneciendo en la Finca Acul</a>, Javier Ruata, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:San_Juan_Cotzal_-_cataratas.jpg">San Juan Cotzal - cataratas</a>, Alex Guerrero (Poldavo), <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Chicken_Buses_in_Antigua_Guatemala.jpg">Chicken Buses in Antigua Guatemala</a>, Roberto Zuñiga, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Xela.jpg">Panorámica de Xela</a>, PabloRosado, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:San_Francisco_El_Alto_6.jpg">San Francisco El Alto 6</a>, Simon Burchell, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Zunil_Guatemala.jpg">Zunil Guatemala</a>, Kaldari, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Fuentes_Georginas_hot_springs_01.jpg">Fuentes Georginas hot springs 01</a>, Kaldari, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Almolonga_valley_in_the_high_mountains_of_Quetzaltenango.jpg">Almolonga valley in the high mountains of Quetzaltenango</a>, Febel3345, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Iglesia_de_Santo_Tom%C3%A1s_2009.JPG">Iglesia de Santo Tomás 2009</a>, chensiyuan, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Chichicastenango_Market_%28Guatemala%2C_March_2020%29_-_37.jpg">Chichicastenango Market (Guatemala, March 2020) - 37</a>, Bruno Rijsman, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Chichicastenango_Market_%28Guatemala%2C_March_2020%29_-_123.jpg">Chichicastenango Market (Guatemala, March 2020) - 123</a>, Bruno Rijsman, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:San_Marcos_La_Laguna%2C_d%C3%A9barcad%C3%A8re.jpg">San Marcos La Laguna, débarcadère</a>, Midiaminuit, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Celebrating_the_women_of_Santiago_Atitl%C3%A1n_-_54974548501.jpg">Celebrating the women of Santiago Atitlán - 54974548501</a>, Bex Walton, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Lago_de_Atitlan_%285%29_%2838532347625%29.jpg">Lago de Atitlan (5) (38532347625)</a>, Hans Birger Nilsen, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Main_street%2C_San_Juan_la_Laguna_Guatemala.jpg">Main street, San Juan la Laguna Guatemala</a>, young shanahan, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Guys_preparing_sawdust_carpet_for_Semana_Santa_in_Antigua%2C_Guatemala.JPG">Guys preparing sawdust carpet for Semana Santa in Antigua, Guatemala</a>, Erik Albers, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Antigua%2C_Guatemala_-_Semana_Santa_2011.jpg">Antigua, Guatemala - Semana Santa 2011</a>, Dennis Sylvester Hurd, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Dyed_Sawdust_Carpet_%28Alfombra_de_Aserrin%29_3.JPG">Dyed Sawdust Carpet (Alfombra de Aserrin) 3</a>, GuateRob (talk) Roberto Medina. Original uploader was GuateRob at en.wikipedia, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Procession_in_Antigua.jpg">Procession in Antigua</a>, JurriaanH, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Parroquia_de_San_Juan_del_Obispo%2C_Sacatep%C3%A9quez_3.jpg">Parroquia de San Juan del Obispo, Sacatepéquez 3</a>, Nerdoguate, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Ciudad_Vieja%2C_Sacatep%C3%A9quez_01.jpg">Ciudad Vieja, Sacatepéquez 01</a>, Simon Burchell, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:San_Antonio_de_Aguas_Calientes_Calle.jpg">San Antonio de Aguas Calientes Calle</a>, chuck_heston, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+    </ul>
+  </details>
 </main>
 <script>
 (function () {
+  var fv = document.getElementById('film-v'), fc = document.getElementById('film-cover');
+  document.getElementById('pb').innerHTML = icon('play');
+  fc.onclick = function () { fc.classList.add('gone'); fv.play().catch(function () {}); };
+  fv.addEventListener('play', function () { fc.classList.add('gone'); });
+
   var visited = {};
   TRAVEL.countries.forEach(function (c) { visited[c.iso] = 1; });
+  visited['084'] = visited['320'] = 1; // Belize and Guatemala are this trip
   var seen = {}, pool = MAPDATA.paths.filter(function (p) { if (!p.n || visited[p.id] || seen[p.n]) return false; seen[p.n] = 1; return true; }).map(function (p) { return p.n; });
   var slot = document.getElementById('slot'), btn = document.getElementById('spin'), busy = false;
-  document.getElementById('left').textContent = pool.length + ' countries and territories still unvisited.';
+  document.getElementById('left').textContent = pool.length + ' more countries and territories to pick from.';
   btn.onclick = function () {
     if (busy || !pool.length) return;
     busy = true; btn.disabled = true;

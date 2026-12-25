@@ -139,12 +139,11 @@
   <section class="wrap board-sec" aria-label="Next departure">
     <div class="board" id="board">
       <img src="../assets/img/yalla-2027.jpg" alt="" loading="lazy">
-      <h2>Next departure: <span class="acc">2027</span></h2>
-      <p>More wild. More remote. More unknown. The board is still deciding where.</p>
+      <h2>Next departure: <span class="acc">Belize &amp; Guatemala</span></h2>
+      <p>Thirty days in 2027, by boat and chicken bus. The film shows the whole route.</p>
       <div class="flaps" id="flaps" aria-live="polite"></div>
       <div class="acts">
-        <a class="btn" href="2027.html" id="see-next">See what's next</a>
-        <button class="btn ghost" id="reflip" type="button">Pick another</button>
+        <a class="btn" href="2027.html" id="see-next">Watch the route film</a>
       </div>
     </div>
   </section>
@@ -172,7 +171,6 @@
   $('pb').innerHTML = icon('play');
   $('more-videos').insertAdjacentHTML('beforeend', icon('arrowR'));
   $('see-next').insertAdjacentHTML('beforeend', icon('arrowR'));
-  $('reflip').insertAdjacentHTML('afterbegin', icon('shuffle'));
   var lb = $('lb');
   var lbImg = document.createElement('img'); lbImg.id = 'lb-img'; lbImg.alt = ''; lb.insertBefore(lbImg, $('lb-cap'));
   var lbReady = false;
@@ -569,7 +567,7 @@
     ['timeline.html', 'Timeline', y0 + ' to ' + y1 + ', year by year', ph('Argentina')],
     ['gallery.html', 'Gallery', 'One photo from each stop', ph('Ethiopia')],
     ['videos.html', 'Videos', 'The film and moments in motion', A + 'video/lion-cubs.jpg'],
-    ['2027.html', '2027', 'The unconquered horizon', A + 'img/yalla-2027.jpg']];
+    ['2027.html', '2027', 'Belize and Guatemala, the film and the route', A + 'img/yalla-2027.jpg']];
   $('chapters').innerHTML = CH.map(function (t, i) {
     return '<li><a href="' + t[0] + '" data-i="' + i + '"><img class="thumb" src="' + t[3] + '" alt="" loading="lazy"><h3>' + t[1] + '</h3><p>' + t[2] + '</p><span class="go">' + icon('upR') + '</span></a></li>';
   }).join('');
@@ -590,15 +588,11 @@
   }
 
   /* ================= 8 · DEPARTURE BOARD ================= */
-  var dests = ['Papua New Guinea', 'Mongolia', 'Madagascar', 'Greenland', 'Vanuatu', 'Chad', 'Kyrgyzstan', 'Suriname', 'Mali', 'Socotra', 'Svalbard', 'Tajikistan'];
-  var visitedNames = {}; T.forEach(function (c) { visitedNames[c.en] = 1; });
-  dests = dests.filter(function (d) { return !visitedNames[d]; });
   var COLS = innerWidth < 600 ? 13 : 18;
-  dests = dests.filter(function (d) { return d.length <= COLS; });
-  var ROWS = [['Flight', 'YALLA 27'], ['From', 'TEL AVIV'], ['To', dests[0]], ['Status', 'BOARDING SOON']];
+  var ROWS = [['Flight', 'YALLA 27'], ['From', 'TEL AVIV'], ['To', 'BELIZE'], ['Then', 'GUATEMALA'], ['Status', 'BOARDING SOON']];
   var CHARS = ' ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
   $('flaps').innerHTML = ROWS.map(function (r, i) {
-    var cells = ''; for (var j = 0; j < COLS; j++) cells += '<span class="fc' + (i === 2 ? ' hl' : '') + '"></span>';
+    var cells = ''; for (var j = 0; j < COLS; j++) cells += '<span class="fc' + (i === 2 || i === 3 ? ' hl' : '') + '"></span>';
     return '<div class="flap-row"><span>' + r[0] + '</span><div class="flap-cells" data-r="' + i + '" aria-label="' + r[0] + ': ' + esc(r[1]) + '">' + cells + '</div></div>';
   }).join('');
   function setRow(i, text, delay) {
@@ -616,17 +610,9 @@
     });
   }
   var flipped = false, di = 0;
-  function flipAll() { ROWS.forEach(function (r, i) { setRow(i, r[1], [0, 160, 260, 380][i]); }); }
+  function flipAll() { ROWS.forEach(function (r, i) { setRow(i, r[1], [0, 160, 260, 340, 440][i]); }); }
   if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { if (es[0].isIntersecting && !flipped) { flipped = true; flipAll(); } }, { threshold: .45 }).observe($('board'));
   else flipAll();
-  function pool() {
-    if (pool.list) return pool.list;
-    if (!window.MAPDATA) return dests;
-    var vis = {}; T.forEach(function (c) { vis[c.iso] = 1; });
-    var seen = {}, out = MAPDATA.paths.filter(function (p) { if (!p.n || vis[p.id] || seen[p.n] || p.n.length > COLS) return false; seen[p.n] = 1; return true; }).map(function (p) { return p.n; });
-    return (pool.list = out.length ? out : dests);
-  }
-  $('reflip').onclick = function () { var L = pool(), d = L[Math.floor(Math.random() * L.length)]; ROWS[2][1] = d; setRow(2, d, 0); };
 })();
 </script>
 </body>
