@@ -7,16 +7,20 @@
 <title>2027 · Where I Have Been</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=4">
 <script src="../assets/data.js"></script>
 <script src="../assets/map-data.js"></script>
 <script src="js/site.js"></script>
 </head>
 <body>
 <main class="wrap">
+  <div class="trip-signs">
+    <img class="trip-bill" src="../assets/img/yalla-2027.jpg" alt="YALA 2027: Remote. Wild. Real. Same me, bigger dreams.">
+    <h1 class="retro-h1"><img src="../assets/img/2027/sign.webp?v=1" alt="Planning: Belize &amp; Guatemala" width="1560" height="1508"></h1>
+  </div>
+
   <div class="trip-head">
-    <h1>Belize &amp; <span class="acc">Guatemala</span></h1>
-    <p>Yalla 2027. From the reef to the volcanoes, by boat and chicken bus.</p>
+    <p>From the reef to the volcanoes, by boat and chicken bus.</p>
   </div>
 
   <section class="film-sec trip-film" id="film">
@@ -35,64 +39,63 @@
     <ol class="stops">
       <li>
         <img src="../assets/img/2027/islands.jpg" alt="Caye Caulker from the air" width="960" height="640" loading="lazy">
-        <p class="days">Days 1–3</p>
         <h3>The islands of Belize</h3>
         <p>Caye Caulker, Hol Chan reef and San Pedro, all by boat.</p>
       </li>
       <li>
         <img src="../assets/img/2027/sanignacio.jpg" alt="The pyramid of Xunantunich" width="960" height="640" loading="lazy">
-        <p class="days">Days 4–5</p>
         <h3>San Ignacio</h3>
-        <p>The Maya site of Xunantunich, then into the ATM cave.</p>
+        <p>A small river town, and the Maya site of Xunantunich.</p>
+      </li>
+      <li>
+        <img src="../assets/img/2027/atm.jpg" alt="Lamp light inside the Actun Tunichil Muknal cave" width="960" height="640" loading="lazy">
+        <h3>The ATM cave</h3>
+        <p>A day underground at Actun Tunichil Muknal. You swim in, then climb to chambers where the Maya left their offerings.</p>
       </li>
       <li>
         <img src="../assets/img/2027/peten.jpg" alt="The island town of Flores" width="960" height="640" loading="lazy">
-        <p class="days">Days 5–7</p>
         <h3>Flores and Tikal</h3>
         <p>Across the border to an island town, Tikal and Yaxha.</p>
       </li>
       <li>
         <img src="../assets/img/2027/semuc.jpg" alt="Turquoise pools at Semuc Champey" width="960" height="640" loading="lazy">
-        <p class="days">Days 8–9</p>
         <h3>Semuc Champey</h3>
         <p>The Lanquín caves, turquoise pools and Cobán.</p>
       </li>
       <li>
         <img src="../assets/img/2027/ixil.jpg" alt="A street in Chajul" width="960" height="640" loading="lazy">
-        <p class="days">Days 10–13</p>
         <h3>The Ixil Triangle</h3>
         <p>Nebaj, Chajul, Acul and Cotzal, up in the mountains.</p>
       </li>
       <li>
         <img src="../assets/img/2027/xela.jpg" alt="Painted chicken buses" width="960" height="640" loading="lazy">
-        <p class="days">Days 14–16</p>
         <h3>Chicken bus to Xela</h3>
         <p>San Francisco El Alto, Zunil, Fuentes Georginas and Almolonga.</p>
       </li>
       <li>
         <img src="../assets/img/2027/atitlan.jpg" alt="Lake Atitlán and its volcano" width="960" height="640" loading="lazy">
-        <p class="days">Days 17–19</p>
         <h3>Chichicastenango and Lake Atitlán</h3>
-        <p>The market first, then from village to village by boat.</p>
+        <p>The market first, then from village to village by boat. In Santiago Atitlán, Holy Week belongs to Maximón, the Maya folk saint. He gets fruit, a procession of his own and a meeting with Christ on Good Friday.</p>
       </li>
       <li>
         <img src="../assets/img/2027/antigua.jpg" alt="A street in Ciudad Vieja with a volcano behind it" width="960" height="640" loading="lazy">
-        <p class="days">Days 20–24</p>
         <h3>Antigua and its villages</h3>
-        <p>The old capital, Ciudad Vieja and San Antonio Aguas Calientes.</p>
+        <p>The old capital, Ciudad Vieja and San Antonio Aguas Calientes. For Holy Week the cobbled streets are covered in carpets of flowers and dyed sawdust, and the processions walk right over them.</p>
+        <button class="btn more" id="holy-open" aria-haspopup="dialog">More details</button>
       </li>
       <li>
         <img src="../assets/img/2027/acatenango.jpg" alt="The volcanoes above the Antigua valley" width="960" height="640" loading="lazy">
-        <p class="days">Days 25–26</p>
         <h3>Acatenango</h3>
         <p>Up to 3,976 m, facing Volcán de Fuego.</p>
+      </li>
+      <li>
+        <img src="../assets/img/2027/guatemalacity.jpg" alt="The National Palace of Culture in Guatemala City" width="960" height="640" loading="lazy">
+        <h3>Guatemala City</h3>
+        <p>The last stop: the central square and the National Palace, before the flight home.</p>
       </li>
     </ol>
   </section>
 
-  <div class="next-hero">
-    <img loading="lazy" src="../assets/img/yalla-2027.jpg" alt="YALA 2027: Remote. Wild. Real. Same me, bigger dreams.">
-  </div>
 
   <section>
     <div class="card roulette">
@@ -115,6 +118,20 @@
       <img src="../assets/img/wall-bear-hug.jpg" alt="Getting a bear hug from a bear" loading="lazy">
     </div>
   </section>
+
+  <dialog class="glass" id="holy" aria-labelledby="holy-t">
+    <button class="glass-x" id="holy-x" aria-label="Close"></button>
+    <div class="glass-in">
+      <figure><img id="holy-img" src="../assets/img/2027/holy-flowers.jpg" alt="A carpet of dyed sawdust, laid out in flowers" width="1200" height="800" loading="lazy"><figcaption id="holy-cap" aria-live="polite">A carpet of dyed sawdust, laid out in flowers</figcaption></figure>
+      <div class="glass-th"><button type="button" data-f="flowers" data-c="A carpet of dyed sawdust, laid out in flowers" aria-label="A carpet of dyed sawdust, laid out in flowers" aria-current="true"><img src="../assets/img/2027/holy-flowers.jpg" alt="" loading="lazy"></button><button type="button" data-f="garden" data-c="Pine needles and fresh flowers, waiting for the procession" aria-label="Pine needles and fresh flowers, waiting for the procession"><img src="../assets/img/2027/holy-garden.jpg" alt="" loading="lazy"></button><button type="button" data-f="making" data-c="Stencils, sawdust and many hands" aria-label="Stencils, sawdust and many hands"><img src="../assets/img/2027/holy-making.jpg" alt="" loading="lazy"></button><button type="button" data-f="orange" data-c="Patterns that look woven" aria-label="Patterns that look woven"><img src="../assets/img/2027/holy-orange.jpg" alt="" loading="lazy"></button><button type="button" data-f="fruit" data-c="This one is made of fruit and pine needles" aria-label="This one is made of fruit and pine needles"><img src="../assets/img/2027/holy-fruit.jpg" alt="" loading="lazy"></button><button type="button" data-f="procession" data-c="The procession, on its way to the Santa Catalina arch" aria-label="The procession, on its way to the Santa Catalina arch"><img src="../assets/img/2027/holy-procession.jpg" alt="" loading="lazy"></button></div>
+      <h2 id="holy-t">Holy Week in Antigua</h2>
+      <p>Semana Santa is the week before Easter. The Spanish brought it in the 16th century, and the Maya mixed in traditions of their own. In 2022 UNESCO added Holy Week in Guatemala to its list of living heritage.</p>
+      <h3>The carpets</h3>
+      <p>They are called <i>alfombras</i>. Families and neighbours make them along the route of the procession, from dyed sawdust, flowers, pine needles and even fruit. Some take dozens of people a whole night. Then the procession walks over them, and only crushed petals are left.</p>
+      <h3>The processions</h3>
+      <p>Heavy wooden floats with figures of Christ and the Virgin are carried on people’s shoulders, to the sound of funeral marches. The men carrying them wear purple robes, and change to black on Good Friday.</p>
+    </div>
+  </dialog>
 
   <details class="credits">
     <summary>Film and photo credits</summary>
@@ -160,6 +177,12 @@
       <li><a href="https://commons.wikimedia.org/wiki/File:Parroquia_de_San_Juan_del_Obispo%2C_Sacatep%C3%A9quez_3.jpg">Parroquia de San Juan del Obispo, Sacatepéquez 3</a>, Nerdoguate, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Ciudad_Vieja%2C_Sacatep%C3%A9quez_01.jpg">Ciudad Vieja, Sacatepéquez 01</a>, Simon Burchell, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:San_Antonio_de_Aguas_Calientes_Calle.jpg">San Antonio de Aguas Calientes Calle</a>, chuck_heston, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Dyed_Sawdust_Carpet_(Alfombra_de_Aserrin).JPG">Dyed Sawdust Carpet (Alfombra de Aserrin)</a>, GuateRob (talk) Roberto Medina, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Dyed_Sawdust_Carpet_(Alfombra_de_Aserrin)_2.JPG">Dyed Sawdust Carpet (Alfombra de Aserrin) 2</a>, GuateRob (talk) Roberto Medina, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Fruit_Carpet_(Alfombra).JPG">Fruit Carpet (Alfombra)</a>, GuateRob (talk), <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Divine_Path_-_Antigua%27s_Semana_Santa_Alfombra.jpg">Divine Path - Antigua&#x27;s Semana Santa Alfombra</a>, Aandhu, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Divine_Display.jpg">Divine Display</a>, Aandhu, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Palacio_Nacional_De_La_Cultura_de_Guatemala_(25089083308).jpg">Palacio Nacional De La Cultura de Guatemala (25089083308)</a>, Hans Birger Nilsen, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
     </ul>
   </details>
 </main>
@@ -169,6 +192,18 @@
   document.getElementById('pb').innerHTML = icon('play');
   fc.onclick = function () { fc.classList.add('gone'); fv.play().catch(function () {}); };
   fv.addEventListener('play', function () { fc.classList.add('gone'); });
+
+  var holy = document.getElementById('holy'), hi = document.getElementById('holy-img'), hc = document.getElementById('holy-cap');
+  document.getElementById('holy-x').innerHTML = icon('x');
+  document.getElementById('holy-open').onclick = function () { fv.pause(); holy.showModal(); document.documentElement.style.overflow = 'hidden'; };
+  document.getElementById('holy-x').onclick = function () { holy.close(); };
+  holy.addEventListener('close', function () { document.documentElement.style.overflow = ''; });
+  holy.addEventListener('click', function (e) {
+    if (e.target === holy) return holy.close();
+    var b = e.target.closest('[data-f]'); if (!b) return;
+    holy.querySelector('[aria-current]').removeAttribute('aria-current'); b.setAttribute('aria-current', 'true');
+    hi.src = '../assets/img/2027/holy-' + b.dataset.f + '.jpg'; hi.alt = hc.textContent = b.dataset.c;
+  });
 
   var visited = {};
   TRAVEL.countries.forEach(function (c) { visited[c.iso] = 1; });

@@ -589,10 +589,10 @@
 
   /* ================= 8 · DEPARTURE BOARD ================= */
   var COLS = innerWidth < 600 ? 13 : 18;
-  var ROWS = [['Flight', 'YALLA 27'], ['From', 'TEL AVIV'], ['To', 'BELIZE'], ['Then', 'GUATEMALA'], ['Status', 'BOARDING SOON']];
+  var ROWS = [['From', 'TEL AVIV'], ['To', 'BELIZE'], ['Then', 'GUATEMALA'], ['Status', 'BOARDING SOON']];
   var CHARS = ' ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
   $('flaps').innerHTML = ROWS.map(function (r, i) {
-    var cells = ''; for (var j = 0; j < COLS; j++) cells += '<span class="fc' + (i === 2 || i === 3 ? ' hl' : '') + '"></span>';
+    var cells = ''; for (var j = 0; j < COLS; j++) cells += '<span class="fc' + (i === 1 || i === 2 ? ' hl' : '') + '"></span>';
     return '<div class="flap-row"><span>' + r[0] + '</span><div class="flap-cells" data-r="' + i + '" aria-label="' + r[0] + ': ' + esc(r[1]) + '">' + cells + '</div></div>';
   }).join('');
   function setRow(i, text, delay) {
