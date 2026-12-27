@@ -60,11 +60,28 @@ p{text-wrap:pretty}
 .nav a.ext{display:inline-flex;align-items:center;gap:4px}
 .nav a.ext .ic{width:.8em;height:.8em}
 @media (hover:hover) and (pointer:fine){.nav a:hover{color:var(--ink)}.nav a:hover::after{transform:scaleX(1)}}
+.nav-more{position:relative;display:flex}
+.nav-more-btn{border:0;background:none;cursor:pointer;font:inherit;font-weight:600;font-size:.86rem;padding:10px 13px;border-radius:999px;color:var(--muted);display:inline-flex;align-items:center;gap:4px;transition:color .2s var(--ease-out)}
+.nav-more-btn .ic{width:.95em;height:.95em;transition:transform .2s var(--ease-out)}
+.nav-more.open .nav-more-btn{color:var(--ink)}
+.nav-more.open .nav-more-btn .ic{transform:rotate(180deg)}
+.nav-pop{position:absolute;top:calc(100% + 6px);right:0;min-width:170px;padding:8px;border-radius:16px;background:#fffaf1;border:1px solid var(--line);box-shadow:var(--shadow);visibility:hidden;opacity:0;transform:translateY(-6px);transform-origin:top right;transition:opacity .18s var(--ease-out),transform .18s var(--ease-out),visibility .18s}
+.nav-more.open .nav-pop{visibility:visible;opacity:1;transform:none}
+.nav .nav-pop a{display:flex;justify-content:space-between;align-items:center;padding:11px 12px;border-radius:10px;color:var(--ink)}
+.nav .nav-pop a::after{display:none}
+.nav-pop .ic{width:.9em;height:.9em}
+@media (hover:hover) and (pointer:fine){.nav-more-btn:hover{color:var(--ink)}.nav .nav-pop a:hover{background:rgba(0,0,0,.05)}}
 .icon-btn{border:1px solid var(--line2);background:transparent;color:var(--ink);width:44px;height:44px;border-radius:50%;cursor:pointer;display:none;align-items:center;justify-content:center;flex:none}
-@media (max-width:900px){
+@media (max-width:1040px){
   .icon-btn.menu-btn{display:flex;margin-inline-start:auto}
   .nav{display:none;position:absolute;top:68px;left:0;right:0;background:rgba(247,239,227,.98);border-bottom:1px solid var(--line);padding:6px var(--gutter) 18px;flex-direction:column;margin:0}
-  .nav.open{display:flex}
+  .nav.open{display:flex;max-height:calc(100dvh - 68px);overflow-y:auto}
+  .nav-more{display:block}
+  .nav-more-btn{width:100%;justify-content:space-between;padding:12px 0;font-family:var(--serif);font-size:1.9rem;font-weight:400;line-height:inherit;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0}
+  .nav-more-btn .ic{width:.8em;height:.8em}
+  .nav-pop{position:static;display:none;padding:0;border:0;border-radius:0;background:none;box-shadow:none;transform:none;transition:none}
+  .nav-more.open .nav-pop{display:block}
+  .nav .nav-pop a{padding:12px 0 12px 20px;border-radius:0;font-size:1.5rem}
   .nav a{padding:12px 0;font-family:var(--serif);font-size:1.9rem;font-weight:400;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0}
   .nav a::after{display:none}
   .nav a.on{color:var(--a1)}
@@ -387,7 +404,7 @@ footer.site-foot{margin-top:40px;padding:34px 0 40px;border-top:1px solid var(--
 @media (hover:hover) and (pointer:fine){.vcard:hover{border-color:var(--line2)}.vcard:hover .th::after{transform:scale(1.1)}}
 .vcard h3{font-size:1.55rem;padding:14px 18px 18px;line-height:1.1}
 .vcard video{width:100%;aspect-ratio:16/9;background:#000;object-fit:contain}
-.card.film{padding:0}
+.card.film{padding:0;background:linear-gradient(180deg,var(--card2),var(--card))}
 .card.film .film-cap{padding:18px 20px 20px}
 
 /* 2027 */
@@ -421,7 +438,7 @@ footer.site-foot{margin-top:40px;padding:34px 0 40px;border-top:1px solid var(--
 /* 2027: billboard with a 70s sign hanging under it */
 .trip-signs{display:flex;flex-direction:column;align-items:center;padding-top:clamp(20px,3vw,36px)}
 .trip-bill{width:min(100%,820px);height:auto;border-radius:var(--r);box-shadow:var(--shadow);position:relative;z-index:1}
-.retro-h1{position:relative;width:min(94%,680px);margin:22px 0 0;line-height:0}
+.retro-h1{position:relative;width:min(100%,820px);margin:22px 0 0;line-height:0}
 .retro-h1 img{position:relative;z-index:1;width:100%;height:auto;filter:drop-shadow(0 18px 20px rgba(110,70,30,.32))}
 .retro-h1::before,.retro-h1::after{content:"";position:absolute;top:-26px;width:6px;height:34px;background:#2a1a12;left:24%}
 .retro-h1::after{left:auto;right:24%}
