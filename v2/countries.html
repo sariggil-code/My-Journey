@@ -10,6 +10,17 @@
 <link rel="stylesheet" href="css/style.css?v=6">
 <script src="../assets/data.js"></script>
 <script src="js/site.js?v=2"></script>
+<style>
+.journey{display:grid;grid-template-columns:1.35fr 1fr;overflow:hidden;text-decoration:none;color:inherit;margin:10px 0 6px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);transition:transform .4s ease,border-color .3s}
+.journey:hover{transform:translateY(-3px);border-color:var(--line2)}
+.journey .jth{min-height:240px;background:#1a120b center/cover}
+.journey .jcap{padding:26px 26px 24px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.journey .jkick{font-family:var(--mono);letter-spacing:.16em;text-transform:uppercase;font-size:.72rem;color:var(--muted)}
+.journey h2{font-family:var(--serif);font-weight:400;line-height:1;margin:0;font-size:clamp(2.2rem,5vw,3.2rem)}
+.journey p{margin:0;color:var(--muted)}
+.journey .jgo{margin-top:6px;font-weight:700;color:var(--a1)}
+@media (max-width:720px){.journey{grid-template-columns:1fr}.journey .jth{min-height:0;aspect-ratio:1200/558}}
+</style>
 </head>
 <body>
 <main class="wrap">
@@ -21,6 +32,11 @@
     <input class="search" id="q" type="search" placeholder="Search a country…" aria-label="Search a country">
     <div class="chips" id="themes"></div>
   </div>
+  <a class="card journey" href="../journey/index.html?from=v2">
+    <div class="jth" role="img" aria-label="Antique world map with a flag on every country I have visited" style="background-image:url(../assets/img/my-journey-atlas.jpg)"></div>
+    <div class="jcap"><div class="jkick">Interactive · map and atlas</div><h2>My Journey</h2>
+      <p>An antique world map with a flag on every country. Tap a flag for a photo, or open the atlas for a page on each continent.</p><span class="jgo">Open the map →</span></div>
+  </a>
   <div id="list"></div>
 </main>
 <script>
@@ -33,7 +49,7 @@
       return '<button class="chip' + (theme === k ? ' on' : '') + '" data-k="' + k + '">' + THEMES[k] + ' <b>' + T.filter(function (c) { return c.themes.indexOf(k) >= 0; }).length + '</b></button>';
     }).join('');
     var out = '', total = 0, s = q.trim().toLowerCase();
-    CONT_ORDER.forEach(function (k) {
+    ['africa', 'asia', 'samerica', 'namerica', 'europe'].forEach(function (k) {
       var cs = T.filter(function (c) {
         return c.cont === k && (!theme || c.themes.indexOf(theme) >= 0) && (!s || c.en.toLowerCase().indexOf(s) >= 0 || c.he.indexOf(q.trim()) >= 0);
       }).sort(function (a, b) { return a.en.localeCompare(b.en); });

@@ -303,6 +303,7 @@ addEventListener('keydown', e => { if (e.key === 'Escape' && $('veil').classList
 // no sound on this page
 const sfx = () => {}, sflip = null, sdoor = null, music = () => {};
 
+if (/[?&]from=v2\b/.test(location.search)) $('home').href = '../v2/countries.html';
 home(); lastVP = vw() + 'x' + vh();
 if (location.hash === '#atlas') { history.replaceState({a: 1}, '', '#atlas'); openAtlas(false); }
 }
